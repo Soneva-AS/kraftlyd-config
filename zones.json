@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "zones": [
+    {
+      "name": "PA",
+      "on": ["MTX:mem_512/20017/1/0/0/0/0", "MTX:mem_512/20017/1/1/0/0/0"],
+      "level": ["MTX:mem_512/20017/0/0/0/0/0", "MTX:mem_512/20017/0/1/0/0/0"],
+      "bass": ["MTX:mem_512/20019/0/0/0/2/0", "MTX:mem_512/20019/0/1/0/2/0"],
+      "treble": ["MTX:mem_512/20019/0/0/3/2/0", "MTX:mem_512/20019/0/1/3/2/0"],
+      "maxDecibels": 0
+    },
+    {
+      "name": "Kafé",
+      "on": ["MTX:mem_512/20017/1/2/0/0/0", "MTX:mem_512/20017/1/3/0/0/0"],
+      "level": ["MTX:mem_512/20017/0/2/0/0/0", "MTX:mem_512/20017/0/3/0/0/0"],
+      "bass": ["MTX:mem_512/20019/0/2/0/2/0", "MTX:mem_512/20019/0/3/0/2/0"],
+      "treble": ["MTX:mem_512/20019/0/2/3/2/0", "MTX:mem_512/20019/0/3/3/2/0"],
+      "bassNeutralDecibels": 3,
+      "maxDecibels": 0
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lydkabel rack",
+      "on": ["MTX:mem_512/60001/0/8/0/0/0", "MTX:mem_512/60001/0/9/0/0/0"],
+      "level": ["MTX:mem_512/60000/0/8/0/0/0", "MTX:mem_512/60000/0/9/0/0/0"],
+      "maxDecibels": 0
+    },
+    {
+      "name": "Lydkabel bar",
+      "on": ["MTX:mem_512/60001/0/10/0/0/0", "MTX:mem_512/60001/0/11/0/0/0"],
+      "level": ["MTX:mem_512/60000/0/10/0/0/0", "MTX:mem_512/60000/0/11/0/0/0"],
+      "maxDecibels": 0
+    },
+    {
+      "name": "Mikser",
+      "on": ["MTX:mem_512/60001/0/6/0/0/0", "MTX:mem_512/60001/0/7/0/0/0"],
+      "level": ["MTX:mem_512/60000/0/6/0/0/0", "MTX:mem_512/60000/0/7/0/0/0"],
+      "maxDecibels": 0
+    },
+    {
+      "name": "PC",
+      "on": ["MTX:mem_512/60001/0/4/0/0/0", "MTX:mem_512/60001/0/5/0/0/0"],
+      "level": ["MTX:mem_512/60000/0/4/0/0/0", "MTX:mem_512/60000/0/5/0/0/0"],
+      "maxDecibels": 0
+    },
+    { "name": "Mikrofon 1", "on": ["MTX:mem_512/60001/0/0/0/0/0"], "level": ["MTX:mem_512/60000/0/0/0/0/0"], "bass": ["MTX:mem_512/20004/0/0/0/2/0"], "treble": ["MTX:mem_512/20004/0/0/2/2/0"], "maxDecibels": 0 },
+    { "name": "Mikrofon 2", "on": ["MTX:mem_512/60001/0/1/0/0/0"], "level": ["MTX:mem_512/60000/0/1/0/0/0"], "bass": ["MTX:mem_512/20004/0/1/0/2/0"], "treble": ["MTX:mem_512/20004/0/1/2/2/0"], "maxDecibels": 0 },
+    { "name": "Mikrofon 3", "on": ["MTX:mem_512/60001/0/2/0/0/0"], "level": ["MTX:mem_512/60000/0/2/0/0/0"], "bass": ["MTX:mem_512/20004/0/2/0/2/0"], "treble": ["MTX:mem_512/20004/0/2/2/2/0"], "maxDecibels": 0 }
+  ],
+  "scenarios": [
+    { "name": "Presentasjon", "description": "Mikrofon 1 i PA", "symbol": "mic", "on": ["PA", "Mikrofon 1"] },
+    { "name": "Presentasjon med musikk", "description": "Mikrofon 1 og musikk fra Lydkabel rack i PA", "symbol": "music.mic", "on": ["PA", "Mikrofon 1", "Lydkabel rack"] },
+    { "name": "Party", "description": "Musikk fra Lydkabel rack i PA og Kafé", "symbol": "party.popper", "on": ["PA", "Kafé", "Lydkabel rack"] },
+    { "name": "Rolig lounge", "description": "Musikk fra Lydkabel rack i Kafé", "symbol": "cup.and.saucer", "on": ["Kafé", "Lydkabel rack"] },
+    { "name": "Alt av", "description": "Slår av alle soner og kilder", "symbol": "power", "on": [] }
+  ]
+}
