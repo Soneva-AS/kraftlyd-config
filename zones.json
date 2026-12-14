@@ -50,9 +50,9 @@
   ],
   "scenarios": [
     { "name": "Presentasjon", "description": "Mikrofon 1 i PA", "symbol": "mic", "on": ["PA", "Mikrofon 1"] },
-    { "name": "Presentasjon med musikk", "description": "Mikrofon 1 og musikk fra Lydkabel rack i PA", "symbol": "music.mic", "on": ["PA", "Mikrofon 1", "Lydkabel rack"] },
-    { "name": "Party", "description": "Musikk fra Lydkabel rack i PA og Kafé", "symbol": "party.popper", "on": ["PA", "Kafé", "Lydkabel rack"] },
-    { "name": "Rolig lounge", "description": "Musikk fra Lydkabel rack i Kafé", "symbol": "cup.and.saucer", "on": ["Kafé", "Lydkabel rack"] },
+    { "name": "Presentasjon med musikk", "description": "Mikrofon 1 og musikk fra Lydkabel rack og bar i PA", "symbol": "music.mic", "on": ["PA", "Mikrofon 1", "Lydkabel rack", "Lydkabel bar"] },
+    { "name": "Party", "description": "Musikk fra Lydkabel rack og bar i PA og Kafé", "symbol": "party.popper", "on": ["PA", "Kafé", "Lydkabel rack", "Lydkabel bar"] },
+    { "name": "Rolig lounge", "description": "Musikk fra Lydkabel rack og bar i Kafé", "symbol": "cup.and.saucer", "on": ["Kafé", "Lydkabel rack", "Lydkabel bar"] },
     { "name": "Alt av", "description": "Slår av alle soner og kilder", "symbol": "power", "on": [] }
   ]
 }
